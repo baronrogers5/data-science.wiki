@@ -1,4 +1,3 @@
-# Machine Learning Basics
 
 > Machine Learning is the art of learning insights from data, using a set of
 algorithms and stats.
